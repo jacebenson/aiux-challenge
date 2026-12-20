@@ -67,6 +67,17 @@ export default class ChallengeHomePage extends AIUXElement {
     this._search = '';
   }
 
+  _gameHref(slug) {
+    const id = slug.replace(/-/g, '_');
+    const override = { memory: 'memory_game', tetris: 'tetris_game' }[slug] || id;
+    if (typeof window !== 'undefined') {
+      const p = window.location.pathname || '';
+      if (p.includes('$sp.do') || p.startsWith('/sp')) return `/$sp.do?id=${override}`;
+      if (p.endsWith('.do')) return `/${override}.do`;
+    }
+    return `/?widget=${slug}`;
+  }
+
   render() {
     const q = this._search.toLowerCase();
     const list = BUILT_GAMES.filter(
@@ -74,7 +85,8 @@ export default class ChallengeHomePage extends AIUXElement {
     );
 
     return html`
-      <div style="max-width:1100px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;color:#f3f4f6;">
+      <div style="background:#111827;min-height:100vh;padding:24px;font-family:system-ui,sans-serif;color:#f3f4f6;">
+      <div style="max-width:1100px;margin:0 auto;">
         <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:14px;margin-bottom:20px;">
           <div>
             <div style="font-size:12px;color:#38bdf8;font-weight:700;letter-spacing:.1em;text-transform:uppercase;">AIUX Game Challenge</div>
@@ -86,7 +98,7 @@ export default class ChallengeHomePage extends AIUXElement {
 
         <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px;">
           ${list.map((g) => html`
-            <a href="/?widget=${g.slug}" style="display:flex;flex-direction:column;justify-content:space-between;gap:8px;padding:14px 16px;background:#1a1a1a;border:1px solid #2a2a2a;border-radius:12px;text-decoration:none;color:inherit;">
+            <a href="${this._gameHref(g.slug)}" style="display:flex;flex-direction:column;justify-content:space-between;gap:8px;padding:14px 16px;background:#1a1a1a;border:1px solid #2a2a2a;border-radius:12px;text-decoration:none;color:inherit;">
               <div>
                 <div style="font-size:12px;color:#9ca3af;margin-bottom:4px;">#${g.num} • by ${g.author}</div>
                 <div style="font-size:16px;font-weight:700;color:#fff;">${g.title}</div>
@@ -95,6 +107,7 @@ export default class ChallengeHomePage extends AIUXElement {
             </a>
           `)}
         </div>
+      </div>
       </div>
     `;
   }
