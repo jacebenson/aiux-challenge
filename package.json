@@ -5,6 +5,7 @@
   "type": "module",
   "description": "Playable Web Component recreations of the ServiceNow AIUX Game Challenge entries — built for jsn-aiux and Lux Lab.",
   "scripts": {
+    "test": "node --test test/*.test.js src/lux/widgets/*/*.test.js",
     "dev": "jsn-aiux dev . --port 4000",
     "deploy:uipage": "jsn-aiux deploy . --target uipage",
     "deploy:sp": "jsn-aiux deploy . --target spwidget --public"
