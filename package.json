@@ -1,0 +1,15 @@
+{
+  "name": "aiux-challenge",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Playable Web Component recreations of the ServiceNow AIUX Game Challenge entries — built for jsn-aiux and Lux Lab.",
+  "scripts": {
+    "dev": "jsn-aiux dev . --port 4000",
+    "deploy:uipage": "jsn-aiux deploy . --target uipage",
+    "deploy:sp": "jsn-aiux deploy . --target spwidget --public"
+  },
+  "dependencies": {
+    "lit": "^3.2.1"
+  }
+}

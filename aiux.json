@@ -1,0 +1,6 @@
+{
+  "name": "AIUX Game Challenge",
+  "basename": "aiux-challenge",
+  "srcDir": "src/lux",
+  "landing": "/home"
+}
