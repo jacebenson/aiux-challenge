@@ -1,3 +1,4 @@
+import "../../components/credit-footer.js";
 import { html, css } from 'lit';
 import { customElement } from 'lit/decorators.js';
 import { AIUXWidgetElement, decorators } from '@servicenow/aiux/aiux-components-core';
@@ -102,6 +103,8 @@ export default class RhythmGameWidget extends AIUXWidgetElement {
           <button @click=${() => this._hit('red')} style="height:82px;border-radius:12px;border:0;background:#ef4444;color:#fff;font-size:18px;font-weight:800;cursor:pointer;">🔴 DON (D / F)</button>
           <button @click=${() => this._hit('blue')} style="height:82px;border-radius:12px;border:0;background:#0284c7;color:#fff;font-size:18px;font-weight:800;cursor:pointer;">🔵 KA (J / K)</button>
         </div>
+      
+        <aiux-credit author="Leo Francia" url="https://www.linkedin.com/posts/leojmfrancia_taking-up-the-challenge-from-pawe%C5%82-pietryka-ugcPost-7501308178832367616-tGp5/"></aiux-credit>
       </div>
     `;
   }

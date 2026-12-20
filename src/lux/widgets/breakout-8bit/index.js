@@ -1,3 +1,4 @@
+import "../../components/credit-footer.js";
 import { html, css } from 'lit';
 import { customElement } from 'lit/decorators.js';
 import { AIUXWidgetElement, decorators } from '@servicenow/aiux/aiux-components-core';
@@ -125,6 +126,8 @@ export default class Breakout8BitWidget extends AIUXWidgetElement {
           <button @click=${() => this._start()} style="padding:7px 16px;background:#fff;color:#000;border:0;border-radius:6px;font-weight:700;cursor:pointer;">${this._running ? 'Restart' : 'Start'}</button>
           ${this._msg ? html`<span style="font-size:12px;color:#9ca3af;">${this._msg}</span>` : ''}
         </div>
+      
+        <aiux-credit author="Kamil Teřl" url="https://www.linkedin.com/posts/kamilterl_servicenow-glidefather-ugcPost-7501661804545155072--cwX/"></aiux-credit>
       </div>
     `;
   }

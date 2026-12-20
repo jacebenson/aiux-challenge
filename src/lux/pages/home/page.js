@@ -8,6 +8,11 @@ const BUILT_GAMES = [
   { num: 3, slug: 'breakout-8bit', title: 'Breakout 8-Bit', author: 'Kamil Teřl', desc: 'Classic 8-bit Arkanoid/Breakout with 5 rainbow brick rows.' },
   { num: 4, slug: 'rhythm-game', title: 'Rhythm Game', author: 'Leo Francia', desc: 'Taiko-style rhythm track with D/F (red) and J/K (blue) drum hits.' },
   { num: 5, slug: 'memory', title: 'Memory', author: 'Jace Benson', desc: 'Emoji card matching game with move counter.' },
+  { num: 6, slug: 'galaxy-defender', title: 'Galaxy Defender', author: 'Leeon Passi', desc: 'Galaga-style vertical space shooter with alien formation.' },
+  { num: 7, slug: 'night-shift', title: 'Night Shift', author: 'Feodor Venetsianov', desc: 'Mini-Doom 3D Canvas raycaster inside a dark data center.' },
+  { num: 8, slug: 'tetris', title: 'Tetris', author: 'Martin Rudack', desc: 'Clean Horizon 10x20 Tetris with Score, Level, Lines & touch controls.' },
+  { num: 9, slug: 'instance-down', title: 'INSTANCE//DOWN', author: 'Kyle Burns', desc: 'Vampire Survivors auto-shooter: on-call admin vs. P1 tickets.' },
+  { num: 10, slug: 'portal-kombat', title: 'Portal Kombat', author: 'Leo Francia', desc: '2D fighter with 1P/2P toggle, health bars & special strikes.' },
 ];
 
 @customElement('aiux-challenge-home-page')

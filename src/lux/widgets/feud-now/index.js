@@ -1,3 +1,4 @@
+import "../../components/credit-footer.js";
 import { html, css } from 'lit';
 import { customElement } from 'lit/decorators.js';
 import { AIUXWidgetElement, decorators } from '@servicenow/aiux/aiux-components-core';
@@ -165,6 +166,8 @@ export default class FeudNowWidget extends AIUXWidgetElement {
             `)}
           </div>
         </div>
+      
+        <aiux-credit author="Roger Poore" url="https://www.linkedin.com/posts/roger-poore-1867374_servicenow-servicenowgamification-rogerwillcodeforfood-ugcPost-7501795880757391360-5dN1/"></aiux-credit>
       </div>
     `;
   }

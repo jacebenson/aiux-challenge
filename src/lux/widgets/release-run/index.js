@@ -1,3 +1,4 @@
+import "../../components/credit-footer.js";
 import { html, css } from 'lit';
 import { customElement } from 'lit/decorators.js';
 import { AIUXWidgetElement, decorators } from '@servicenow/aiux/aiux-components-core';
@@ -222,6 +223,8 @@ export default class ReleaseRunWidget extends AIUXWidgetElement {
         <div style="margin-top:12px;font-size:11px;color:#94a3b8;display:flex;flex-wrap:wrap;gap:4px;">
           ${RELEASES.slice(0, this._releaseIdx).map((r) => html`<span style="padding:2px 6px;border-radius:999px;background:#1a1033;border:1px solid #31205e;color:#e2e8f0;">${r.flag} ${r.name}</span>`)}
         </div>
+      
+        <aiux-credit author="Paweł Pietryka" url="https://www.linkedin.com/posts/pawel-pietryka_servicenow-aiux-servicenowdev-ugcPost-7501259119828381698-QaEt/"></aiux-credit>
       </div>
     `;
   }

@@ -1,3 +1,4 @@
+import "../../components/credit-footer.js";
 import { html, css } from 'lit';
 import { customElement } from 'lit/decorators.js';
 import { AIUXWidgetElement, decorators } from '@servicenow/aiux/aiux-components-core';
@@ -58,6 +59,8 @@ export default class MemoryGameWidget extends AIUXWidgetElement {
             return html`<button @click=${() => this._flip(i)} style="height:72px;font-size:28px;border-radius:10px;border:1px solid #26355c;background:${open ? '#1e293b' : '#0f172a'};color:#fff;cursor:pointer;">${open ? emoji : '?'}</button>`;
           })}
         </div>
+      
+        <aiux-credit author="Jace Benson" url="https://www.linkedin.com/posts/jacebenson_setting-up-serviceow-ai-experience-share-7501786562909753345-EygX/"></aiux-credit>
       </div>
     `;
   }
